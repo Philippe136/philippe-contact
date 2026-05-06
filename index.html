@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Philippe Saladino — Consultant IA</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d5a8c 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #1a1a1a;
+  }
+  
+  .card {
+    background: white;
+    border-radius: 20px;
+    max-width: 380px;
+    width: 100%;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+  
+  .header {
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d5a8c 100%);
+    padding: 40px 30px 30px;
+    text-align: center;
+    color: white;
+    position: relative;
+  }
+  
+  .avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e07a2f 0%, #f59f5a 100%);
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: white;
+    font-weight: 700;
+    border: 4px solid rgba(255,255,255,0.2);
+  }
+  
+  .name {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    margin-bottom: 4px;
+  }
+  
+  .role {
+    font-size: 14px;
+    opacity: 0.9;
+    font-weight: 400;
+  }
+  
+  .role-badge {
+    display: inline-block;
+    background: rgba(224,122,47,0.9);
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+  }
+  
+  .body {
+    padding: 25px 25px 20px;
+  }
+  
+  .description {
+    font-size: 13px;
+    color: #555;
+    line-height: 1.5;
+    text-align: center;
+    margin-bottom: 22px;
+    padding: 0 5px;
+  }
+  
+  .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  
+  .action-button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background: #f8f9fb;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #1a1a1a;
+    transition: all 0.2s;
+  }
+  
+  .action-button:active {
+    background: #eef0f4;
+    transform: scale(0.98);
+  }
+  
+  .action-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d5a8c 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  
+  .action-content {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .action-label {
+    font-size: 11px;
+    color: #888;
+    margin-bottom: 1px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .action-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1a1a1a;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .save-button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #e07a2f 0%, #f59f5a 100%);
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  
+  .save-button:active {
+    transform: scale(0.98);
+  }
+  
+  .footer {
+    text-align: center;
+    padding: 18px 25px 25px;
+    color: #999;
+    font-size: 11px;
+    border-top: 1px solid #f0f0f0;
+    margin-top: 5px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="header">
+    <div class="avatar">PS</div>
+    <div class="name">Philippe Saladino</div>
+    <div class="role">Consultant IA terrain</div>
+    <div class="role-badge">MARSEILLE</div>
+  </div>
+  
+  <div class="body">
+    <div class="description">
+      J'accompagne les dirigeants et équipes de PME pour intégrer l'IA dans leur quotidien et gagner du temps concrètement.
+    </div>
+    
+    <div class="actions">
+      <a href="tel:+33766398355" class="action-button">
+        <div class="action-icon">📞</div>
+        <div class="action-content">
+          <div class="action-label">Téléphone</div>
+          <div class="action-value">07 66 39 83 55</div>
+        </div>
+      </a>
+      
+      <a href="mailto:saladinop136@gmail.com" class="action-button">
+        <div class="action-icon">✉️</div>
+        <div class="action-content">
+          <div class="action-label">Email</div>
+          <div class="action-value">saladinop136@gmail.com</div>
+        </div>
+      </a>
+      
+      <a href="https://maps.apple.com/?q=Les+Chartreux+Marseille" class="action-button" target="_blank">
+        <div class="action-icon">📍</div>
+        <div class="action-content">
+          <div class="action-label">Localisation</div>
+          <div class="action-value">Les Chartreux, Marseille</div>
+        </div>
+      </a>
+    </div>
+    
+    <a href="philippe-saladino.vcf" download class="save-button">
+      📲 Enregistrer mon contact
+    </a>
+  </div>
+  
+  <div class="footer">
+    Pour gagner du temps avec l'IA<br>
+    sans changer vos habitudes
+  </div>
+</div>
+
+</body>
+</html>
